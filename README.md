@@ -96,6 +96,17 @@ Completed three troubleshooting scenarios:
 ## Project Documentation and Evidence
 
 The repository includes a detailed project document and screenshots organized by implementation stage. The screenshots provide evidence of the configurations, verification steps, and troubleshooting exercises completed during the lab.
+[View Active Directory Home Lab Project Documentation (PDF)](Documentation/Active-Directory-Home-Lab-Project.pdf)
+
+### Screenshot Evidence
+
+- [01 - Initial VM Screenshots](01%20-%20Initial%20VM%20Screenshots/)
+- [02 - VM Configuration](02-VM%20Configuration/)
+- [03 - AD Lab Network Configuration](03-AD-Lab-Network-Configuration/)
+- [04 - Active Directory Setup](04-Active%20Directory%20Setup/)
+- [05 - User and Group Management](05-User-and-Group-Management/)
+- [06 - Group Policy](06%20-%20Group%20Policy/)
+- [07 - Troubleshooting](07%20-%20Troubleshooting/)
 
 ## Project Outcome
 
